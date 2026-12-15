@@ -1126,7 +1126,7 @@
                             title: cleanTitle || `Untitled Study #${state.artworks.length + 1}`,
                             artist: 'Private Collection',
                             dataUrl: ev.target.result,
-                            shareDataUrl: compressImageForSharing(img, 200, 0.5),
+                            shareDataUrl: compressImageForSharing(img, 720, 0.5),
                             aspect: img.width / Math.max(img.height, 1)
                         });
                         processed++;
